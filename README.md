@@ -1,21 +1,17 @@
-# Samwel Gachiri | Lead Systems Architect
+### Samwel Gachiri — Full-Stack & AI Software Engineer
 
-## Architecture & Focus
-I engineer high-velocity, decentralized data pipelines and automated compliance middleware for Tier-1 financial institutions. My architecture focuses on Zero-Knowledge environments, Distributed Ledger Technology (DLT), and Agentic AI orchestration to neutralize enterprise regulatory friction.
+B.Sc. Computer Science (First Class Honours) based in Nairobi (`UTC+3`). I build production backend systems, automated financial/regulatory compliance engines, and applied AI workflows.
 
-Currently building **AgriBackup**: The Sovereign Compliance Oracle (SCO) for African Saccos and VASPs.
+**Core Stack**
+- **Backend & Data:** Python, TypeScript, Node.js, Java (Spring Boot), PostgreSQL, MySQL, Redis, REST APIs
+- **Frontend:** React, Vue.js, Tailwind CSS
+- **AI & Infrastructure:** LLM/RAG Workflows, Document Automation, Hedera Consensus Service (HCS), Docker, CI/CD
 
-## Core Engineering Competencies
-- **Ledger & Cryptography:** Hedera Mainnet Integration, Solidity, Smart Contract Architecture
-- **AI & Logic:** Agentic Pipelines, MeTTa (AGI Reasoning), Cross-Domain Ontology Mapping
-- **Backend & Data:** Redis, Native SQL Optimization, Node.js, SpringBoot, Asynchronous Ingestion Engines
-- **Frontend & Deployment:** Vue.js, React, Scalable Enterprise UI/UX
+**Selected Engineering Work**
+- **AgriBackup Audit & GRC Engine:** Full-stack platform automating Excel Trial Balance anomaly detection, zero-variance working paper generation, and editable `.docx` Management Letter exports alongside EUDR geospatial verification pipelines.
+- **EUDR Enterprise API ([Repo](https://github.com/AgriBackup/eudr-enterprise-api)):** Backend ingestion service processing GeoJSON farm boundaries, Sentinel-2 deforestation checks, and cryptographic verification anchoring via Hedera.
+- **AgriBackup AI Trust Engine ([Repo](https://github.com/samwel-gachiri/agribackup-ai-trust-engine)):** Kotlin service anchoring compliance audit outputs to Hedera Consensus Service (HCS).
+- **Climate Witness Chain (1st Place — AGI Hackathon, Private Repo):** Decentralized climate-event reporting and automated micro-insurance payout prototype built with MeTTa and Solidity.
 
-## Recent Deployments
-- **AgriBackup Governance Risk and Compliance (GRC):** Engineered a stateless ETL interceptor and multi-domain GRC engine (SASRA, IFRS 9, KRA, ODPC) with deterministic Hedera DLT anchoring for financial institutions.
-- **Sovereign Compliance Oracle (SCO):** Operates as a zero-trust, cryptographically secured compliance middleware layer bridging legacy mobile money rails to decentralized networks for VASP regulations. | [SCO Documentation](https://github.com/AgriBackup/sco-docs) | [Enterprise API](https://agribackup.gitbook.io/sco-enterprise-api) |
-- **Climate Witness Chain (1st Place - AGI + MeTTa Hackathon):** Architected a self-modifying decentralized system using MeTTa programming language, spatial Euclidean algorithms, and Solidity smart contracts for automated climate insurance payouts.
-
-## Connect
-- **Email:** samwel@agribackup.com
-- **LinkedIn:** [Samwel Gachiri](https://www.linkedin.com/in/samwel-nganga-a52258248)
+**Links**
+- **LinkedIn:** [Samwel Nganga](https://www.linkedin.com/in/samwel-nganga-a52258248)
